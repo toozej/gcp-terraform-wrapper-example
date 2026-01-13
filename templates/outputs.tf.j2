@@ -1,0 +1,5 @@
+{% for out in outputs %}
+output "{{ out }}" {
+  value = module.this.{{ out }}
+}
+{% endfor %}

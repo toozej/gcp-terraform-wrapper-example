@@ -1,0 +1,19 @@
+{
+  "modules": {
+    "dataflow": {
+      "repo": "https://github.com/terraform-google-modules/terraform-google-dataflow.git",
+      "ref": "v6.3.0",
+      "path": "."
+    },
+    "vm": {
+      "repo": "https://github.com/terraform-google-modules/terraform-google-vm.git",
+      "ref": "v12.0.0",
+      "path": "."
+    },
+    "pubsub": {
+      "repo": "https://github.com/terraform-google-modules/terraform-google-pubsub.git",
+      "ref": "v7.0.0",
+      "path": "."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{% for name, v in variables.items() %}
+variable "{{ name }}" {
+  type        = {{ v.type }}
+  description = "{{ v.description }}"
+
+  {% if not v.required %}
+  default     = {{ v.default }}
+  {% endif %}
+
+  {% if v.validation %}
+  validation {
+    condition     = {{ v.validation.condition }}
+    error_message = "{{ v.validation.error }}"
+  }
+  {% endif %}
+}
+{% endfor %}

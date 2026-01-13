@@ -1,0 +1,7 @@
+module "this" {
+  source = "{{ upstream_source }}?ref={{ upstream_version }}"
+
+{% for name in variables.keys() %}
+  {{ name }} = var.{{ name }}
+{% endfor %}
+}
